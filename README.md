@@ -4,11 +4,11 @@ AI 应用、文档自动化与数据可视化
 
 我做商务演示时，经常碰到最后一刻要改数据，手里却只有一张图。这里记录我怎样把图片里的内容做回可以修改、可以复核的文件。
 
-[![海报转 PPTX 实测，六月处理量由 360 吨改为 384 吨](hero.png)](https://github.com/1508894617wjy-alt/poster-to-pptx)
+[![海报转 PPTX 实测，六月处理量由 360 吨改为 384 吨](https://github.com/user-attachments/assets/004f606c-7a8c-4a07-8881-fca60292b7b0)](https://1508894617wjy-alt.github.io/poster-to-pptx/)
 
 ### 先试一次改稿
 
-[**拖动看试改前后**](https://1508894617wjy-alt.github.io/poster-to-pptx/)　·　[下载可编辑样稿](https://github.com/1508894617wjy-alt/poster-to-pptx/raw/refs/heads/main/editable.pptx)　·　[看原图与试改对照](https://github.com/1508894617wjy-alt/poster-to-pptx#实测)　·　[在线检查 PPTX](https://1508894617wjy-alt.github.io/pptx-preflight/)
+[**拖动看试改前后**](https://1508894617wjy-alt.github.io/poster-to-pptx/)　·　[下载可编辑样稿](https://1508894617wjy-alt.github.io/poster-to-pptx/editable.pptx)　·　[看原图与试改对照](https://github.com/1508894617wjy-alt/poster-to-pptx#实测)　·　[在线检查 PPTX](https://1508894617wjy-alt.github.io/pptx-preflight/)
 
 打开模拟稿，试着把六月处理量改为 **384 吨**，再把日均量手动改为 **16 吨**。还可以单独删除中上方的排水口照片，检查底下有没有残留。
 
