@@ -10,11 +10,13 @@
 
 [![PPT Rebuild 海报数字修改示例，点击打开分层演示](hero.png)](https://1508894617wjy-alt.github.io/ppt-rebuild/auto-layers.html)
 
-### 试着把 360 改成 384
+### 只剩一张图，也能改一格数据吗？
 
-在一张水处理模拟海报上，实验版 Agent 拆出了 **36 个文本框、9 个独立图片图层和 1 张原生表格**。下载样稿，找到右下角的六月处理量，直接点进单元格改数字。再选中一张照片，把它拖到旁边，看字和表格还在不在原位。
+拿原创虚构的月面勘探车「砾光 L7」试试。给出一张 PNG，自动识别出了 **5 行 7 列的原生表格**。再补框和校对，得到 38 个文本框和 9 个可独立移动的图片区域。下载精修稿，试着把 F 区用时从 **56** 改成 **59**，再把相机移走。
 
-[打开交互演示](https://1508894617wjy-alt.github.io/ppt-rebuild/auto-layers.html)可以逐层查看拆解效果和残影。演示采用实验版预先生成的结果，公开版精细抠图需要指定主体范围。
+[查看自动初稿](https://1508894617wjy-alt.github.io/ppt-rebuild/L7-raw.pptx)　·　[打开分层演示](https://1508894617wjy-alt.github.io/ppt-rebuild/auto-layers.html)　·　[试改前后对照](https://1508894617wjy-alt.github.io/ppt-rebuild/example.html)
+
+项目、概念插图和数据均用于模拟演示。精修稿的图表按整图移动，另附[可改图表数据的设计原稿](https://1508894617wjy-alt.github.io/ppt-rebuild/editable.pptx)。
 
 | 项目 | 可以用它做什么 |
 | --- | --- |
